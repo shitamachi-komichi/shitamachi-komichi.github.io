@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kaori-no-komichi.glossychasm4.chatgpt.site/sitemap.xml

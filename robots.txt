@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://shitamachi-komichi.github.io/ai-video-radar-jp/sitemap.xml
+Sitemap: https://shitamachi-komichi.github.io/kaori-no-komichi/sitemap.xml

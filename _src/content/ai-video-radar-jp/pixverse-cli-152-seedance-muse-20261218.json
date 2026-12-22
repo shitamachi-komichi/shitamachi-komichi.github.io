@@ -1,0 +1,22 @@
+{
+ "slug": "pixverse-cli-152-seedance-muse-20261218",
+ "title": "PixVerse CLI 1.5.2、Seedance 2.6とMuse Video 2！ 新顔二つを見比べよう",
+ "summary": "12月18日の更新で二つのモデルが仲間入り。最長30秒、さて画質はどうだい？",
+ "label": "PixVerse CLI",
+ "category": "ツール",
+ "sourceDate": "2026-12-18",
+ "sourceName": "PixVerseAI 公式GitHub・変更履歴",
+ "sourceUrl": "https://github.com/PixVerseAI/cli/blob/main/CHANGELOG.md",
+ "published": "2026-12-21",
+ "publishedAt": "2026-12-21T03:23:42.389Z",
+ "sections": [
+  {
+   "heading": "新顔が一つ、いやいや二つもだ",
+   "text": "お立ち会い、PixVerseのCLI、文字で命令を打ち込む操作道具でしてね。12月18日の公式変更履歴によると、1.5.2でSeedance 2.6とMuse Video 2、二つまとめて使えるようになったんだそうな。あちこち店を回らず、一か所で二つを見比べるってぇ寸法ですよ。"
+  },
+  {
+   "heading": "同じ30秒でも、画質まで同じとは限りません",
+   "text": "Seedanceは4〜30秒で720p、1080p、4K。Museも4〜30秒ですが案内されてる画質は720p。こいつぁPixVerse CLIでのお話ですよ。肝心のお代や無制限プランは変更履歴じゃ不明。新顔が二つで心が弾んでも、財布まで飛び跳ねちゃいけませんや。"
+  }
+ ]
+}

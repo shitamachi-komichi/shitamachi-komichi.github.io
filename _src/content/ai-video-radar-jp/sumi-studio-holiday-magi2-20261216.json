@@ -1,0 +1,46 @@
+{
+ "slug": "sumi-studio-holiday-magi2-20261216",
+ "title": "Sumi Studio、MAGI-2導入と年末年始セール！ 初年度最大50％引き",
+ "summary": "1080pのMAGI-2が登場したうえ、年払いの初年度が最大半額ってぇ話だ。ただし二年目のお代まで見てこそのお買い物ですよ。",
+ "label": "Sumi Studio",
+ "category": "料金・ガイド",
+ "sourceDate": "2026-12-16",
+ "sourceName": "Sumi Studio 公式リリースノート",
+ "sourceUrl": "https://sumistudio.ai/en/releases",
+ "published": "2026-12-22",
+ "publishedAt": "2026-12-21T23:00:07.073Z",
+ "comparison": {
+  "title": "初年度の割引率、どれほど違う？",
+  "unit": "％",
+  "conditions": "個人向けウェブ年払いの初年度、通常月額12回分との比較。Starter・Pro・Ultraの基本枠。",
+  "sourceUrl": "https://sumistudio.ai/en/holiday",
+  "rows": [
+   {
+    "label": "Starter",
+    "value": 20
+   },
+   {
+    "label": "Pro",
+    "value": 40
+   },
+   {
+    "label": "Ultra",
+    "value": 50
+   }
+  ]
+ },
+ "sections": [
+  {
+   "heading": "新顔は1080p、4秒から30秒！",
+   "text": "12月16日の更新でSumi StudioにMAGI-2が加わったんですよ。文章や画像をもとに、最初と最後の絵を指定する方法や参照素材を使う方法も選べる。縦長も横長も作れますが、どの方式も文章での指示が要るんですな。一本あたりのお代は生成前に表示される仕組みだ。"
+  },
+  {
+   "heading": "年末の大売り出し、勘定をご覧！",
+   "text": "英語版公式セールページでは個人向け年払いの初年度はStarterが182.40米ドル、Proが424.80米ドル、Ultraが2,394米ドル。通常の月額を12回払う場合より順に20％、40％、50％引きだ。期間は12月18日から日本時間2027年1月5日17時ごろまで、ウェブ購入向けですよ。詳しい値札は https://sumistudio.ai/en/holiday に出ております。"
+  },
+  {
+   "heading": "おまけにも賞味期限があるんだ",
+   "text": "年払いProには2,500、Ultraには10,000のHappyWan用ボーナスクレジットが付くものの、有効なのは発行から7日間。月ごとの通常クレジットも繰り越せませんや。年払いの更新額はそれぞれ228、708、4,788米ドル。半額の札だけ見て一年分を抱え込んじゃいけませんよ。使う量と相談しておくんなさい。"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "slug": "runway-dev-happywan-prime-4k-seedance-26-20261218",
+ "title": "HappyWan Primeが4K HDR対応、Seedance 2.6もRunway Devへ！",
+ "summary": "こいつぁ二本立てだ！ HappyWan Primeは最長45秒の4K HDR、Seedance 2.6は最長30秒の4Kが開発者向けAPIにやって来たんですよ。",
+ "label": "Runway Dev",
+ "category": "ツール",
+ "sourceDate": "2026-12-18",
+ "sourceName": "Runway Dev 公式変更履歴",
+ "sourceUrl": "https://docs.dev.runwayml.com/changelog/",
+ "published": "2026-12-22",
+ "publishedAt": "2026-12-21T22:59:57.936Z",
+ "comparison": {
+  "title": "4Kの出力1秒、お代はいくら？",
+  "unit": "クレジット/秒",
+  "conditions": "Runway Dev API、4K出力1秒あたり。入力・参照動画料金、税、最低課金（Seedance 2.6）を除く単価。品質比較ではない。",
+  "sourceUrl": "https://docs.dev.runwayml.com/guides/pricing/",
+  "rows": [
+   {
+    "label": "HappyWan Prime SDR",
+    "value": 51
+   },
+   {
+    "label": "HappyWan Prime HDR",
+    "value": 59
+   },
+   {
+    "label": "Seedance 2.6",
+    "value": 117
+   }
+  ]
+ },
+ "sections": [
+  {
+   "heading": "まずは45秒、しかも4Kだ！",
+   "text": "お客さん、長さばかりじゃございませんよ。12月18日の公式変更履歴によると、HappyWan Primeがネイティブ4Kに対応したってぇんです。2〜45秒の尺はそのまま、通常のSDRと、明暗の表現幅が広いHDRの両方が選べるんだねぇ。どちらも10ビットのHEVC形式のMP4。もっとも、通常版HappyWanには4KもHDRも付きませんや。"
+  },
+  {
+   "heading": "もう一方の新顔、Seedance 2.6だ",
+   "text": "こちらは文章、画像、動画から4〜30秒、720p・1080p・4Kと三つの画質が選べて、音声生成も任意で使えるってぇ話。480pもドラフトモードもないんですな。下書きや画質違いの試作を重ねたい方は、そこを忘れちゃいけませんよ。"
+  },
+  {
+   "heading": "さてお代は、秒単位ですよ",
+   "text": "公式API料金では1クレジット0.01米ドル。4KのHappyWan Primeは出力1秒あたりSDRが51、HDRが59クレジット、入力動画は別に毎秒31。Seedance 2.6の4Kは出力毎秒117、入力・参照動画は毎秒61だ。地域によって税もかかるんですよ。これは開発者向けの値段で、画質の優劣を実機で比べたわけじゃありませんや。財布と作品、どちらも大事になさっておくんなさい。"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "slug": "developer-note-studio-jadu-audio-20261125",
+ "title": "AI開発の小話：映像を切ったら、音がはみ出した！ こりゃひと苦労だ",
+ "summary": "Studio Jaduの開発チーム、504カットの学習素材を前に思わぬ難題にぶつかったそうな。",
+ "label": "開発者の小話",
+ "category": "研究・新モデル",
+ "sourceDate": "2026-11-25",
+ "sourceName": "Studio Jadu（Hugging Faceへの開発チーム寄稿）",
+ "sourceUrl": "https://huggingface.co/blog/StudioJadu/sentinels-h3-lora",
+ "published": "2026-12-21",
+ "publishedAt": "2026-12-21T04:07:17.068Z",
+ "sections": [
+  {
+   "heading": "さあ、切ったつもりがまだ続いてた？",
+   "text": "ちょいと聞いておくんなさい。Studio Jaduの開発チーム、自社アニメを504カットに分けたんだそうな。ところが画は切れても前後のセリフや効果音がはみ出す、音が途中で切れる。こりゃ目だけじゃ分からない苦労だねぇ。"
+  },
+  {
+   "heading": "立派な品にも下ごしらえがあるもんだ",
+   "text": "余計な音まで覚えさせちゃならんと音声も整理したそうでね。華やかな映像の裏で、地道な仕事をする人がいる。いやはや、ありがたいもんですな。"
+  }
+ ]
+}

@@ -107,3 +107,9 @@ header{border-top:4px solid #0b736f}
 .article-figure figcaption{font-size:13px}
 .article-body .sourcebox{padding:14px;margin:22px 0}
 @media(max-width:430px){.article-page h1{font-size:26px}.article-body h2{font-size:20px}.article-body{line-height:1.75}.article-page .dek{font-size:16px}}
+
+/* 記事の画像がスマホで横にはみ出さないようにする */
+.article-figure .editorial-photo.hero-photo{width:100%;height:auto;max-height:none;aspect-ratio:16/9}
+.sale-tag{display:inline-block;background:#b3261e;color:#fff;border-radius:4px;padding:1px 8px;font-size:13px;font-weight:700}
+.sale-tag.ended{background:#536477}
+.meta{flex-wrap:wrap}

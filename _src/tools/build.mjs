@@ -20,6 +20,7 @@ for(const site of Object.keys(SITES)){
     const g=cfg.sites[site].googleVerification;if(p.endsWith('.html'))t=t.replace(/(<meta name="google-site-verification" content=")[^"]*/,(m,h)=>g?h+g:m)}
    b=Buffer.from(t)}
   const f=path.join(out,site,p);fs.mkdirSync(path.dirname(f),{recursive:true});fs.writeFileSync(f,b)}
+ const st=path.join(root,'sites',site,'static');if(fs.existsSync(st))fs.cpSync(st,path.join(out,site),{recursive:true});
  console.log(site,paths.size,'ファイル');
 }
 fs.rmSync(path.join(root,'.tmp'),{recursive:true,force:true});

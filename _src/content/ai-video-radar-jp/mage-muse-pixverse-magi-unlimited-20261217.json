@@ -1,26 +1,31 @@
 {
- "slug": "mage-muse-pixverse-magi-unlimited-20261217",
- "title": "Muse Video 2・PixVerse V7・MAGI-2、Mageで条件付き無制限だ！",
- "summary": "無制限と聞いちゃ耳が動くねぇ。Mageが三つの新顔を追加したんですが、作り放題には尺と会員プランの条件があるんですよ。",
- "label": "Mage",
- "category": "料金・ガイド",
- "sourceDate": "2026-12-17",
- "sourceName": "Mage 公式発表",
- "sourceUrl": "https://www.mage.space/blog/muse-video-20-pixverse-v7-magi-2",
- "published": "2026-12-22",
- "publishedAt": "2026-12-21T23:00:02.661Z",
- "sections": [
-  {
-   "heading": "三つ並んだ新顔、ご覧あれ！",
-   "text": "12月17日のMageの発表だ。Muse Video 2は最長30秒、Max会員の無制限枠は720pで4秒まで。MAGI-2もMaxなら1080pで4秒まで使い放題ってぇんです。PixVerse V7は一度に最長60秒をうたう一方、無制限のほうはProで3秒、Pro Plusで7秒、Maxで11秒まで。長尺が作れるからって、その長さが全部込みとは限りませんや。"
-  },
-  {
-   "heading": "お代と待ち時間も見ていこう",
-   "text": "公式の会員料金案内では、Proが月30米ドル、Pro Plusが60米ドル、Maxが200米ドル。税抜きの月払い表示で、年払いはないそうだ。さらに無制限枠はウェブ版に限られ、APIやMCPでは従量制のGemsを使うんですよ。公式ヘルプによれば無制限生成は通常の有料生成より遅い場合もあるんですな。料金案内は https://www.mage.space/help/plans/plans-and-prices で読めますよ。"
-  },
-  {
-   "heading": "長い一本なら、勘定は別だよ",
-   "text": "短いカットを何度も試す方には気になる話だねぇ。ただし枠外の設定には別途Gemsが要るし、実際の待ち時間はまだ独自に測っておりません。お客さん、欲しいのが4秒か30秒か、そこを決めてから月謝を払うんですよ。"
+  "slug": "mage-muse-pixverse-magi-unlimited-20261217",
+  "title": "Muse Video 2・PixVerse V7・MAGI-2、Mageで条件付き無制限！ その「条件」の話だよ",
+  "summary": "三つまとめて入ったのはめでてえが、作り放題にゃ長さと会員の決まりがあるんだ。",
+  "label": "Mage",
+  "category": "料金・ガイド",
+  "sourceDate": "2026-12-17",
+  "sourceName": "Mage 公式発表",
+  "sourceUrl": "https://www.mage.space/blog/muse-video-20-pixverse-v7-magi-2",
+  "published": "2026-12-22",
+  "publishedAt": "2026-12-21T23:00:02.661Z",
+  "sections": [
+    {
+      "heading": "三人いっぺんに来たんだとさ",
+      "text": "12月17日のMageの発表だ。まずMuse Video 2、これは一本30秒まで作れるが、作り放題になるのはMax会員で、720pの4秒まで。MAGI-2もMaxなら1080pの4秒まで作り放題だ。それからPixVerse V7、こいつは一度に最長60秒なんて大きなことを言ってるけどな、作り放題のほうはProで3秒、Pro Plusで7秒、Maxで11秒までなんだよ。な、話はしまいまで聞くもんだろ？"
+    },
+    {
+      "heading": "お代はこうだ。まあ座って聞きな",
+      "text": "公式の料金案内じゃ、Proが月に30ドル、Pro Plusが60ドル、Maxが200ドル。税は別で、年払いはねえってよ。それに、作り放題が効くのはウェブ版だけだ。APIやMCPから使うと、Gemsってのを使った分だけ払うことになる。それと公式のヘルプによりゃ、作り放題のほうが、普通に払って作るより待たされることもあるんだとさ。料金の案内は https://www.mage.space/help/plans/plans-and-prices にあるよ。"
+    },
+    {
+      "heading": "短いのを何べんも試す人にゃ、悪くねえ",
+      "text": "枠からはみ出す長さや画質にゃ、別にGemsが要る。どれくらい待つのかは、うちじゃまだ測っちゃいねえ。知ったかぶりはしねえよ。だからな、自分が欲しいのは4秒なのか、30秒なのか、先に腹を決めるこった。てめえの欲しいものが分かってる奴は、そうそう損はしねえもんだよ。"
+    }
+  ],
+  "video": {
+    "id": "awAVs7zE1zk",
+    "title": "PixVerse V7 Teaser | \"Welcome back, Commander.\"",
+    "channel": "PixVerse"
   }
- ]
 }

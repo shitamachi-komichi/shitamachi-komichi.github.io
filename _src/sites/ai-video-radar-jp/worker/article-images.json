@@ -89,11 +89,11 @@
  },
  "sana-video-25": {
   "url": "/images/articles/sana-video-25.jpg",
-  "alt": "音の波形を見ながら調整するミキサー",
-  "kind": "photo",
-  "credit": "Wikimedia Commons",
-  "rights": "CC0",
-  "rightsUrl": "https://commons.wikimedia.org/?curid=68029117"
+  "alt": "SANA-Video 2.5の仕組みを示す公式図解（映像と音声を並行して生成）",
+  "kind": "official",
+  "credit": "NVlabs / Sana（一部を切り抜き）",
+  "rights": "Apache-2.0",
+  "rightsUrl": "https://github.com/NVlabs/Sana/blob/main/LICENSE"
  },
  "happywan": {
   "url": "/images/articles/happywan.jpg",

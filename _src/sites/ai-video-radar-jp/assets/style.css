@@ -113,3 +113,8 @@ header{border-top:4px solid #0b736f}
 .sale-tag{display:inline-block;background:#b3261e;color:#fff;border-radius:4px;padding:1px 8px;font-size:13px;font-weight:700}
 .sale-tag.ended{background:#536477}
 .meta{flex-wrap:wrap}
+
+.video-frame{aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#10212f}
+.video-frame iframe{width:100%;height:100%;border:0;display:block}
+.video-figure.vertical .video-frame{aspect-ratio:9/16;max-width:280px;margin:0 auto}
+.video-figure.vertical figcaption{text-align:center}

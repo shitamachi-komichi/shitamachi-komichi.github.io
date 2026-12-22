@@ -1,22 +1,28 @@
 {
- "slug": "higgsfield-anime-studio-20261219",
- "title": "Higgsfield Anime Studio、最大45秒の音付きアニメ！ 脚本から役者まで揃えよう",
- "summary": "脚本、キャラクター、背景、31種類のスタイル。アニメ制作の道具がずらりと並んだってぇ話です。",
- "label": "Anime Studio",
- "category": "ツール",
- "sourceDate": "2026-12-19（公開）、12月20日（料金確認）",
- "sourceName": "Higgsfield公式 Anime Studio解説・12月変更履歴",
- "sourceUrl": "https://higgsfield.ai/blog/how-to-make-anime-videos",
- "published": "2026-12-21",
- "publishedAt": "2026-12-21T09:04:23.422Z",
- "sections": [
-  {
-   "heading": "さあさあ、アニメを作りたい人は寄っておくんなさい",
-   "text": "Higgsfieldが12月19日に公開したAnime Studio。3〜45秒の音付きアニメを480pか1080pで作れて、脚本からキャラクターや背景を登録して再利用する道具だそうな。31種類のスタイル、日本語を含む言語まで選べるってぇんです。登場人物が場面ごとに別人じゃ困るってお客さんには気になる話だねぇ。"
-  },
-  {
-   "heading": "さて10秒のお代、きっちり勘定しましょうか",
-   "text": "12月20日の公式ガイドじゃ有料プランが必要で、10秒は480pで10クレジット、1080pは25クレジット。Plusプランで換算した例は約0.49ドルと1.23ドルなんですよ。作り直しと画質でお代は違う。映画の監督になるのは結構ですが、経理係の仕事もお忘れなく。"
+  "slug": "higgsfield-anime-studio-20261219",
+  "title": "Higgsfield Anime Studio、最大45秒の音付きアニメ！ 役者も背景も使い回せるってよ",
+  "summary": "脚本を書いて、役者を決めて、画風は31種類。小さな一座を構えるような道具だよ。",
+  "label": "Anime Studio",
+  "category": "ツール",
+  "sourceDate": "2026-12-19（公開）、12月20日（料金確認）",
+  "sourceName": "Higgsfield公式 Anime Studio解説・12月変更履歴",
+  "sourceUrl": "https://higgsfield.ai/blog/how-to-make-anime-videos",
+  "published": "2026-12-21",
+  "publishedAt": "2026-12-21T09:04:23.422Z",
+  "sections": [
+    {
+      "heading": "顔ぶれの変わらねえ一座ってのは、いいもんだ",
+      "text": "旅回りの芝居でもな、昨日の二枚目が今日は別人じゃ、客は怒るよ。Higgsfieldが12月19日に出したAnime Studioは、そこをちゃんと考えてある。脚本から登場人物や背景をこさえて登録しといて、何べんでも出てもらえるんだとさ。長さは3秒から45秒、音も付いて、画質は480pか1080p。画風は31種類で、日本語のセリフも選べるってんだ。"
+    },
+    {
+      "heading": "座長になるなら、そろばんも要るぜ",
+      "text": "12月20日の公式ガイドだと、使えるのは有料プランだけだ。10秒こさえるのに480pで10クレジット、1080pで25クレジット。Plusプランで勘定した例が、およそ0.49ドルと1.23ドルだとさ。やり直しゃその分かかるし、画質を上げりゃまたかかる。まあ、最初の客がひとりだっていいじゃねえか。そのひとりが笑ってくれりゃ、立派な座長だよ。"
+    }
+  ],
+  "video": {
+    "id": "ogegl6S9Kc4",
+    "title": "Introducing Anime Studio | Unlimited for up to 14 Days",
+    "channel": "Higgsfield AI",
+    "vertical": true
   }
- ]
 }

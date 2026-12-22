@@ -1,22 +1,27 @@
 {
- "slug": "pixverse-v7-90-second-research-20261218",
- "title": "PixVerse V7、2Kで90秒の研究成果！ おっとお客さん、今は60秒版ですよ",
- "summary": "90秒と60秒、ここを取り違えちゃいけません。12月18日の技術解説と製品ベータのお話だ。",
- "label": "PixVerse V7",
- "category": "研究・新モデル",
- "sourceDate": "2026-12-18（技術解説）、12月15日（製品発表）",
- "sourceName": "PixVerse公式・V7技術解説（研究論文 arXiv:2612.25958）",
- "sourceUrl": "https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation",
- "published": "2026-12-21",
- "publishedAt": "2026-12-21T09:04:19.593Z",
- "sections": [
-  {
-   "heading": "さあ注目、90秒！ ただし研究のお披露目だ",
-   "text": "お立ち会い、12月18日のPixVerse公式技術解説にゃ、V7が2Kで90秒を一括生成できる研究成果が載ってるんですな。ところが90秒は今後の提供予定。12月15日発表の製品ベータ版は最長60秒なんですよ。期待の数字と、今すぐ使える数字は分けて勘定しましょうや。"
-  },
-  {
-   "heading": "長く作るには、無駄な勘定を省くってぇ工夫だ",
-   "text": "Omni-Oneで文章、画像、映像、音をまとめて扱い、OmniCoreで計算の無駄を減らすそうな。公式説明じゃ注意計算を最大99%省き、フル精度に比べ提供時の計算量を約60%削減したと。お代が60%引きって話じゃありませんよ。看板の大きな数字には、それぞれ意味があるってぇもんですな。"
+  "slug": "pixverse-v7-90-second-research-20261218",
+  "title": "PixVerse V7、2Kで90秒の研究成果！ でもな、今使えるのは60秒までだよ",
+  "summary": "90秒と60秒、ここを聞き間違えちゃいけねえ。12月18日の技術解説の話だ。",
+  "label": "PixVerse V7",
+  "category": "研究・新モデル",
+  "sourceDate": "2026-12-18（技術解説）、12月15日（製品発表）",
+  "sourceName": "PixVerse公式・V7技術解説（研究論文 arXiv:2612.25958）",
+  "sourceUrl": "https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation",
+  "published": "2026-12-21",
+  "publishedAt": "2026-12-21T09:04:19.593Z",
+  "sections": [
+    {
+      "heading": "90秒だってよ！ ……ってのは、まだ先の話だ",
+      "text": "12月18日に出たPixVerseの公式の技術解説を読むとな、V7は2Kの映像を90秒、一気にこさえられるところまで来たんだとさ。すげえじゃねえか、と膝を打ったところで、よく読むと「これから出す予定」なんだな。12月15日に発表になった製品のベータ版は、最長60秒だ。約束と、もう手元にあるものは、分けて考えなきゃいけねえよ。"
+    },
+    {
+      "heading": "無駄を省くってのは、偉いことだよ",
+      "text": "仕組みのほうはな、Omni-Oneってのが文章も絵も映像も音もまとめて面倒を見て、OmniCoreってのが無駄な計算を減らすんだとさ。公式の説明じゃ、注意計算ってのを最大で99%省いて、フル精度のときに比べて提供時の計算を60%ほど減らしたってよ。おっと、お代が六割引きになるって意味じゃねえからな。そこは頼むよ。まあ、90秒の約束、気長に待とうじゃねえか。待つ楽しみってのもあるんだ。"
+    }
+  ],
+  "video": {
+    "id": "cDuJMXEkTGU",
+    "title": "PixVerse V7 Is Live with 60 Seconds in a Single Generation",
+    "channel": "PixVerse"
   }
- ]
 }

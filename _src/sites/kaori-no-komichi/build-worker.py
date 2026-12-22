@@ -11,4 +11,5 @@ out=Path('dist/server')
 out.mkdir(parents=True,exist_ok=True)
 manifest=Path('dist/.openai');manifest.mkdir(parents=True,exist_ok=True)
 (manifest/'hosting.json').write_bytes(Path('.openai/hosting.json').read_bytes())
-(out/'index.js').write_text('const BASE = '+json.dumps(assets,ensure_ascii=False)+';\n'+Path('worker/index.js').read_text())
+affiliates={p.stem:p.read_text() for p in Path('worker/affiliates').glob('*.html')}
+(out/'index.js').write_text('const AFFILIATES = '+json.dumps(affiliates,ensure_ascii=False)+';\n'+'const BASE = '+json.dumps(assets,ensure_ascii=False)+';\n'+Path('worker/index.js').read_text())

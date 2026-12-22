@@ -1,30 +1,37 @@
 {
  "slug": "shigeta-tokyo-cleansing-balm-202612",
- "title": "植物オイルでメイクを落とす、SHIGETAの新しいクレンジングバーム",
+ "title": "SHIGETAの新作クレンジングバーム。青葉と柑橘が香る、とろけるオイル",
  "category": "ニュース",
- "summary": "ローズヒップなどの植物オイルを配合したクレンジングバームが12月15日に登場。夜のケアに香りを取り入れる新しい選択肢です。",
- "body": "## 植物の恵みを夜のケアに\n12月15日、SHIGETA PARISから植物オイルを配合したクレンジングバーム（150g、税込5,060円）が登場しました。メイクを落とす時間に、香りを楽しみたい方にも気になる新商品です。\n\n## どんなオイルが入っているの？\nローズヒップ、ラズベリー、ザクロのオイルを組み合わせ、オリーブ由来のスクワランも配合。グリーンリーフと柑橘を思わせる香りが特徴です。植物由来という説明は、製品全体のオーガニック認証を意味するものではありません。\n\n## 使い方と選ぶポイント\n公式の案内では、乾いた手と顔でなじませ、水を加えて乳化させてから洗い流します。ダブル洗顔は不要とのこと。香りや肌との相性には個人差があるため、刺激を感じたら使用を中止しましょう。毎日のケアを少し楽しみにしてくれそうな一品ですね。",
+ "summary": "SHIGETA PARISから12月15日に発売された「トリートメント クレンジングバーム」。ローズヒップなど3種の植物オイル、青葉と柑橘の精油の香り、使い方と価格を公式発表から紹介します。",
+ "body": "帰宅してまず、顔を洗いたい。そんな夜に寄り添う新作が、SHIGETA PARISから12月15日に発売されました。名前は「トリートメント クレンジングバーム」。150gで税込5,060円です。\n\n## 肌の上で、バームからオイルへ\n\n指にとると厚みのあるバームが、肌になじませるうちになめらかなオイル状に変わります。軸になるのは、ローズヒップ、ザクロ、ラズベリーの3つのオイル。オリーブ由来のスクワランも、うるおいを守る成分として配合されています。\n\n## 青葉のあとに、柑橘の明るさ\n\n香りは天然精油によるもの。ガルバナムやクラリセージの青々しさに、グレープフルーツとレモンが重なります。発表文には「自分の時間へ」という言葉があり、一日を切り替える香りとして考えられていることが伝わってきます。\n\n## 使い方と、選ぶ前に\n\nメイクになじませたら少量の水で乳化させ、ぬるま湯で流します。ダブル洗顔は不要とのこと。香りのある洗顔料なので、敏感な方は成分を確かめ、刺激を感じたら使うのをやめましょう。製品全体のオーガニック認証は、発表文では確認できませんでした。",
  "published": "2026-12-22",
+ "updated": "2026-12-22",
  "sourceDate": "2026-12-15",
  "sources": [
   {
-   "label": "SHIGETA PARIS 公式発表（12月15日）",
-   "url": "https://prtimes.jp/main/html/rd/p/000000051.000078807.html"
+   "label": "SHIGETA｜公式プレスリリース（12月15日）",
+   "url": "https://prtimes.com/main/html/rd/p/000000051.000078807.html"
   },
   {
-   "label": "SHIGETA PARIS 公式の使い方",
+   "label": "SHIGETA PARIS｜使い方",
    "url": "https://shigetaparis.jp/blogs/how-to-use/tcb150_how-to-use"
-  },
-  {
-   "label": "画像ライセンス CC BY-SA 4.0",
-   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
  ],
  "image": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Rosales_-_Rosa_canina_-_2.jpg/960px-Rosales_-_Rosa_canina_-_2.jpg",
-  "credit": "ローズヒップの参考写真（商品・実際の原料の写真ではありません）／Emőke Dénes, Wikimedia Commons",
-  "permission": "CC BY-SA 4.0（改変なし、出典・作者・ライセンス表記）",
-  "permission_url": "https://commons.wikimedia.org/wiki/File:Rosales_-_Rosa_canina_-_2.jpg"
+  "url": "/images/shigeta-cleansing-balm.jpg",
+  "alt": "SHIGETA「トリートメント クレンジングバーム」",
+  "kind": "official",
+  "credit": "画像提供：SHIGETA株式会社",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000000051.000078807.html"
+ },
+ "image2": {
+  "url": "/images/shigeta-cleansing-balm-texture.jpg",
+  "alt": "チューブと、黄金色のバームの質感",
+  "kind": "official",
+  "credit": "画像提供：SHIGETA株式会社",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000000051.000078807.html"
  },
  "updatedAt": "2026-12-21T22:03:02.724Z"
 }

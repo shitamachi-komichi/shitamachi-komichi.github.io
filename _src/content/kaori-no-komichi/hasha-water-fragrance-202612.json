@@ -1,26 +1,33 @@
 {
  "slug": "hasha-water-fragrance-202612",
- "title": "アルコールフリーの香水、Hashaの新しい香り",
+ "title": "水がベースの香水「Hasha」。静かな夜の香りと、朝のスパイス",
  "category": "ニュース",
- "summary": "12月15日に登場したHashaの水性フレグランス。柑橘やスパイスなど、2種類の香りを選べます。",
- "body": "## 水性フレグランスが登場\nライフスタイルブランドHashaは12月11日、水性のアルコールフリーフレグランス2種類を発表しました。12月15日からコスメキッチンやビープルで発売。価格はそれぞれ50mL、税込4,620円です。ハンドクリームも同時に登場しました。\n\n## 2種類の香りを知る\nTempleはベルガモットやマンダリンを含む柑橘、花、木を思わせる香り。Churchはジンジャー、ナツメグ、ジャスミン、ラベンダー、バニラなどを組み合わせています。柑橘の爽やかさやスパイスの温かみなど、好みの香調で選べそうです。\n\n## 香り選びの参考に\nアルコールフリーという特徴は、すべての方に刺激がないことを保証するものではありません。香料などに敏感な方は特に成分を確認し、可能なら店頭で試しましょう。製品全体のオーガニック認証の有無は公式の商品情報で確認してください。",
+ "summary": "東京発の新ブランドHashaから、アルコールを使わない水性フレグランス2種が12月15日に発売。TempleとChurchの香りの違い、価格、扱っている店を公式発表から紹介します。",
+ "body": "アルコールの刺激が気になって、香水から遠ざかっていた。そんな方の目に留まりそうなのが、東京発の新ブランド「Hasha（ハシャ）」です。12月15日から、コスメキッチンやビープルで扱いが始まりました。\n\n## 水に、精油の香りをのせて\n\n水をベースにしたアルコールフリー処方で、吹きかけて使うミストタイプ。香りは2種類、それぞれ50mLで税込4,620円です。\n\n## 夜のTemple、朝のChurch\n\nTemple（テンプル）は、ベルガモットとマンダリンで始まり、ジャスミンやネロリの白い花、シダーウッドとベチバーの木の香りへ。夜の静けさを思わせる組み合わせです。\n\nChurch（チャーチ）は、ジンジャーとナツメグのスパイスから。ジャスミンとラベンダーを経て、バニラやパチョリの温かさが残ります。こちらは一日の始まりに向けた香りとされています。\n\n## 選ぶときに\n\nアルコールフリーは「誰にも刺激がない」という意味ではありません。香料に敏感な方は成分を確かめ、できれば店頭で試してから。Templeには同じ名前のハンドクリーム（50g、税込2,970円）もありますが、香りの組み立ては少し違います。",
  "published": "2026-12-22",
+ "updated": "2026-12-22",
  "sourceDate": "2026-12-11",
  "sources": [
   {
-   "label": "Hasha 公式発表（12月11日）",
+   "label": "マッシュホールディングス｜公式プレスリリース（12月11日）",
    "url": "https://prtimes.com/main/html/rd/p/000004685.000018505.html"
-  },
-  {
-   "label": "画像ライセンス CC BY 4.0",
-   "url": "https://creativecommons.org/licenses/by/4.0/"
   }
  ],
  "image": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Ginger_rhizome.jpg/960px-Ginger_rhizome.jpg",
-  "credit": "ジンジャーの参考写真（商品・実際の原料の写真ではありません）／Malcolm Koo, Wikimedia Commons",
-  "permission": "CC BY 4.0（改変なし、作者・出典・ライセンス表記）",
-  "permission_url": "https://commons.wikimedia.org/wiki/File:Ginger_rhizome.jpg"
+  "url": "/images/hasha-fragrance-temple.jpg",
+  "alt": "ハシャ フレグランス テンプル",
+  "kind": "official",
+  "credit": "画像提供：株式会社マッシュホールディングス",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000004685.000018505.html"
+ },
+ "image2": {
+  "url": "/images/hasha-fragrance-church.jpg",
+  "alt": "ハシャ フレグランス チャーチ",
+  "kind": "official",
+  "credit": "画像提供：株式会社マッシュホールディングス",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000004685.000018505.html"
  },
  "updatedAt": "2026-12-21T22:03:12.471Z"
 }

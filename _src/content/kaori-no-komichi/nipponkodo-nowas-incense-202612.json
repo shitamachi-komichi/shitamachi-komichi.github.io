@@ -1,30 +1,37 @@
 {
  "slug": "nipponkodo-nowas-incense-202612",
- "title": "沈香と白檀を楽しむ、日本香堂「nowas」の新しいお香",
+ "title": "日本香堂「nowas」からお香が登場。4つの香水を、煙でたのしむ",
  "category": "ニュース",
- "summary": "日本香堂の香水ブランドから、4種類のお香が12月18日に発売されました。香木とスパイスの新しい組み合わせに注目です。",
- "body": "## 香水から、お香へ\n日本香堂は12月17日、香りのブランド「nowas」から4種類のお香を発表しました。翌18日に発売され、香水の香調をお香で楽しめるように仕立てています。\n\n## 香木とスパイスの組み合わせ\nAQTとZEPは沈香、TIEとWAFはインド産白檀を使用。ほかの製品の規格に合わなかったシナモンやコリアンダーも、香りの品質を確認して活用しています。天然素材の使い方にも目を向けた取り組みです。各40本入りで、燃焼時間は約13分とのこと。\n\n## 暮らしの中で楽しむには\n短い休憩や読書の時間に、香木の違いを楽しむのも素敵ですね。12月26日から六本木ヒルズのエストネーションで期間限定展開も予定されています。お香は換気をしながら、燃えやすい物のそばを避け、火をつけたまま離れないようにしましょう。煙や香りが苦手な方は無理に使用しないでください。",
+ "summary": "日本香堂のフレグランスブランド「nowas」から、香水4種の世界観を表したお香が12月18日に発売。沈香と白檀の使い分け、4つの香りの違い、価格、都内で開かれる催しをまとめました。",
+ "body": "香水を意味する「パフューム」の語源は、ラテン語で「煙を通して」。香りはもともと、焚いた煙とともに届くものでした。日本香堂の「nowas（ナワズ）」が12月18日に発売したお香は、その原点に立ち返った4種類です。\n\n## 沈香と白檀を、香りごとに\n\nAQTとZEPには沈香、TIEとWAFにはインド産の白檀。土台になる香木を使い分けています。\n\nAQTはピンクローズと沈香。TIEはベルガモットに白檀の甘さ。ZEPは若竹を思わせる清涼感。WAFは白檀とベンゾインのやわらかな甘さ。名前は似ていても、向かう景色はそれぞれ違います。\n\n## 規格外の香辛料も、香りの一部に\n\n品質に問題はないのに製品の基準に届かなかったシナモンとコリアンダーを、香原料として生かしています。箱は「手箱」がモチーフで、錫の香立が付いてきます。\n\n## 価格と、試せる場所\n\n各40本入り、税込6,380円。1本の燃焼時間は約13分です。12月26日から1月20日までエストネーション六本木ヒルズ店、1月8日から31日までFRA-GRA-NZA麻布台ヒルズ店で催しが開かれます。\n\n焚くときは換気をして、燃えやすいものを遠ざけ、火のそばを離れないようにしましょう。",
  "published": "2026-12-22",
+ "updated": "2026-12-22",
  "sourceDate": "2026-12-17",
  "sources": [
   {
-   "label": "日本香堂 公式発表（12月17日）",
+   "label": "日本香堂｜公式プレスリリース（12月17日）",
    "url": "https://prtimes.com/main/html/rd/p/000000120.000049915.html"
   },
   {
    "label": "nowas 公式サイト",
    "url": "https://www.nipponkodo.co.jp/nowas/"
-  },
-  {
-   "label": "画像ライセンス CC BY-SA 4.0",
-   "url": "https://creativecommons.org/licenses/by-sa/4.0/"
   }
  ],
  "image": {
-  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Smoke_of_Incense_sticks.jpg/500px-Smoke_of_Incense_sticks.jpg",
-  "credit": "お香の参考写真（紹介商品の写真ではありません）／Sneha G Gupta, Wikimedia Commons",
-  "permission": "CC BY-SA 4.0（改変なし、作者・出典・ライセンス表記）",
-  "permission_url": "https://commons.wikimedia.org/wiki/File:Smoke_of_Incense_sticks.jpg"
+  "url": "/images/nowas-perfume-incense.jpg",
+  "alt": "手箱型の箱に収まったお香と、錫の香立",
+  "kind": "official",
+  "credit": "画像提供：株式会社日本香堂",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000000120.000049915.html"
+ },
+ "image2": {
+  "url": "/images/nowas-incense-smoke.jpg",
+  "alt": "お香から立ちのぼる煙",
+  "kind": "official",
+  "credit": "画像提供：株式会社日本香堂",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000000120.000049915.html"
  },
  "updatedAt": "2026-12-21T22:03:06.328Z"
 }

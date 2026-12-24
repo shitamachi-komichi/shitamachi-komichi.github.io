@@ -42,5 +42,12 @@
   ]
  },
  "published": "2026-12-24",
- "publishedAt": "2026-12-23T21:02:46.432Z"
+ "publishedAt": "2026-12-23T21:02:46.432Z",
+ "video": {
+  "id": "U0vDup0uXzI",
+  "title": "Global Launch: Dreamina Seedance 2.6 is now live!",
+  "channel": "Dreamina",
+  "note": "Seedance 2.6の紹介。genas.aiの動画ではありません",
+  "vertical": true
+ }
 }

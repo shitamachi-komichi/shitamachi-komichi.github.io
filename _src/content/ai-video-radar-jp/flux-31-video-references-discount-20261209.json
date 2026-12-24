@@ -51,5 +51,11 @@
   "approx": true
  },
  "published": "2026-12-23",
- "publishedAt": "2026-12-22T21:28:26.572Z"
+ "publishedAt": "2026-12-22T21:28:26.572Z",
+ "video": {
+  "id": "uqQ_wvhAlJY",
+  "title": "Introducing FLUX 3",
+  "channel": "Black Forest Labs",
+  "note": "ひとつ前のFLUX 3 Videoの紹介"
+ }
 }

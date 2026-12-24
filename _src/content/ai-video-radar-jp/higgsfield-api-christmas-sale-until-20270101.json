@@ -1,0 +1,38 @@
+{
+ "slug": "higgsfield-api-christmas-sale-until-20270101",
+ "title": "Higgsfield API、Seedance 2.6は3割引きでHappyWanは55％引き！ 元日の朝9時に店じまいだ",
+ "summary": "開発者向けのOpen Higgsfieldがクリスマスのセール中だ。どのモデルも最低3割引き。終わりは日本時間で1月1日の朝9時、寝正月の人は気をつけな。",
+ "label": "Higgsfield API",
+ "category": "料金・ガイド",
+ "sourceDate": "2026-12-25確認",
+ "sourceName": "Open Higgsfield 公式料金ページ",
+ "sourceUrl": "https://open.higgsfield.ai/pricing",
+ "sections": [
+  {
+   "heading": "棚ごと値下げだ、端から端まで見てきな！",
+   "text": "赤い札、金の札、値下げの札！ プログラムからAIを呼び出す窓口、Open Higgsfieldがクリスマスのセールをやってる。目玉のHappyWanが55％引き、Muse Video 2.0が半額、Seedance 2.6が3割引き。じゃあ残りは知らん顔かって？ とんでもねえ、ほかのモデルもみんな3割引きだ。料金表に並んだ品が46。あたしの指じゃ、足まで借りても勘定が合わねえよ。"
+  },
+  {
+   "heading": "さあ、お代だ！ 負けたあとの値で読み上げるよ",
+   "text": "1秒の値段でいくよ。HappyWanは0.050ドルからを、0.023ドルから。Kling 4.5 Previewは0.049を0.034ドルから。Seedance 2.6 Flashが0.120を0.084ドルから、兄貴分のSeedance 2.6は0.265を0.185ドルから。Muse Video 2.0は0.080がすぱっと0.040ドル、こいつだけは「から」が付かねえ。"
+  },
+  {
+   "heading": "「から」の二文字、読み飛ばすんじゃないよ",
+   "text": "台の前で正直に言っとくよ。「から」ってのは、いちばん安い値だ。長さや設定で変わると書いちゃあるが、どの画質ならその値かは、見た表じゃ分からなかった。4Kまで出せるSeedance 2.6も、4Kがこの値だと思い込んじゃいけねえ。それと、これは開発者向けの窓口の値段で、いつもの画面で使う月額プランとは別の札だ。おしまいは世界標準時の1月1日0時、日本じゃ元日の朝9時。初日の出を拝んで、雑煮を食って、それから慌てたんじゃ間に合わねえ。用のある人は、年の内に済ませて、ゆっくり年を越しな。"
+  }
+ ],
+ "sale": {
+  "end": "2027-01-01T09:00:00+09:00",
+  "label": "1月1日 9時まで"
+ },
+ "image": {
+  "url": "https://pd.w.org/2025/12/254693ced19251340.20165067-1152x1536.jpg",
+  "alt": "赤と金の飾り模様が入ったクリスマスの玉飾り",
+  "kind": "photo",
+  "credit": "pbonahora / WordPress Photo Directory",
+  "rights": "CC0",
+  "rightsUrl": "https://wordpress.org/photos/photo/254693ced1/"
+ },
+ "published": "2026-12-25",
+ "publishedAt": "2026-12-24T20:48:41.704Z"
+}

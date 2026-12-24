@@ -16,6 +16,21 @@
    "url": "https://www.cosmekitchen-webstore.jp/Form/Product/ProductDetail.aspx?shop=0&pid=4571649076184"
   }
  ],
- "image": null,
- "updatedAt": "2026-12-22T22:10:47.314Z"
+ "image": {
+  "url": "/images/cosme-kitchen-lucky-bag.jpg",
+  "alt": "コスメキッチンの2027年福袋の巾着と中身",
+  "kind": "official",
+  "credit": "画像提供：株式会社マッシュホールディングス",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000004625.000018505.html"
+ },
+ "updatedAt": "2026-12-22T22:10:47.314Z",
+ "image2": {
+  "url": "/images/cosme-kitchen-lucky-bag-kagayaki.jpg",
+  "alt": "福袋〈輝〉の5品と巾着",
+  "kind": "official",
+  "credit": "画像提供：株式会社マッシュホールディングス",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000004625.000018505.html"
+ }
 }

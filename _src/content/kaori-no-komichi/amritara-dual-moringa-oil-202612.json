@@ -12,6 +12,21 @@
    "url": "https://www.zaikei.co.jp/releases/3753757/"
   }
  ],
- "image": null,
- "updatedAt": "2026-12-22T22:10:47.412Z"
+ "image": {
+  "url": "/images/amritara-dual-moringa.jpg",
+  "alt": "モリンガの葉と種に囲まれた「デュアルモリンガ バリアオイルセラム」",
+  "kind": "official",
+  "credit": "画像提供：株式会社AMRITARA",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000000085.000032421.html"
+ },
+ "updatedAt": "2026-12-22T22:10:47.412Z",
+ "image2": {
+  "url": "/images/amritara-dual-moringa-box.jpg",
+  "alt": "スポイト付きの瓶と外箱",
+  "kind": "official",
+  "credit": "画像提供：株式会社AMRITARA",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000000085.000032421.html"
+ }
 }

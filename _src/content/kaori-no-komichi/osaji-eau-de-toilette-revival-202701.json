@@ -12,6 +12,21 @@
    "url": "https://prtimes.com/main/html/rd/p/000000126.000132927.html"
   }
  ],
- "image": null,
- "updatedAt": "2026-12-23T21:58:43.864Z"
+ "image": {
+  "url": "/images/osaji-eau-de-toilette.jpg",
+  "alt": "OSAJIのオードトワレ3種。左から藤、黒文字、蝋梅",
+  "kind": "official",
+  "credit": "画像提供：株式会社OSAJI",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000000126.000132927.html"
+ },
+ "updatedAt": "2026-12-23T21:58:43.864Z",
+ "image2": {
+  "url": "/images/osaji-roubai.jpg",
+  "alt": "オードトワレ「蝋梅」のボトル",
+  "kind": "official",
+  "credit": "画像提供：株式会社OSAJI",
+  "permission": "報道用プレスリリース素材",
+  "permission_url": "https://prtimes.com/main/html/rd/p/000000126.000132927.html"
+ }
 }

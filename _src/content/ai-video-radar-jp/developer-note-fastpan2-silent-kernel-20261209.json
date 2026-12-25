@@ -1,0 +1,30 @@
+{
+ "slug": "developer-note-fastpan2-silent-kernel-20261209",
+ "title": "AI開発の小話：返事だけ立派で、中身は空っぽ！ 新しいGPUが黙ってさぼってた話",
+ "summary": "世界モデルFastPAN2を速くした研究室の、冷や汗ものの一件だ。機械は動いた、文句も出ねえ。なのに、仕事はひとつも済んじゃいなかった。",
+ "label": "開発者の小話",
+ "category": "研究・新モデル",
+ "sourceDate": "2026-12-09（開発元ブログの日付）",
+ "sourceName": "Hao AI Lab（カリフォルニア大学サンディエゴ校）公式ブログ",
+ "sourceUrl": "https://haoailab.com/blogs/fastpan2/",
+ "sections": [
+  {
+   "heading": "異常なし！ ……って、そいつが異常だよ",
+   "text": "呼べば動く、動けば終わる、終わっても何も書いてねえ！ 映像の続きをこさえる「PAN 2」を、最大19.9倍まで速めたFastPAN2。その計算の部品は、はじめ別の型のGPU向けに作ってあった。そいつを新しいB300に載せたら、中身が空っぽのまま走って、エラーも出さずに帰ってきたんだとさ。"
+  },
+  {
+   "heading": "分からねえなら、分からねえと言いな",
+   "text": "直し方がいいじゃねえか。覚えのねえGPUに載ったら、黙って進まず、その場で止まるようにした。知ったかぶりがいちばん高くつく。あたしの耳にゃ、ちと痛えや。"
+  }
+ ],
+ "image": {
+  "url": "https://pd.w.org/2025/11/670691d97fdf24506.63378987-1152x1536.jpeg",
+  "alt": "暗がりに下がった笠の中で、ぽつんと灯る電球",
+  "kind": "photo",
+  "credit": "Bigul Malayi / WordPress Photo Directory",
+  "rights": "CC0",
+  "rightsUrl": "https://wordpress.org/photos/photo/670691d97f/"
+ },
+ "published": "2026-12-26",
+ "publishedAt": "2026-12-25T20:48:52.208Z"
+}

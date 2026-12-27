@@ -1,0 +1,70 @@
+{
+ "slug": "seedance-26-flash-byteplus-20-off-until-20270115",
+ "title": "Seedance 2.6 Flash、本家BytePlusのAPIで2割引き！ 締め切りは個人と会社で別々だ、札を読み違えるなよ",
+ "summary": "ByteDanceの動画AI、Seedance 2.6の安いほうの弟分「Flash」が、開発者向けの窓口で定価の20％引き。個人は日本時間1月15日の午前1時まで、会社は2月1日の午前1時までだよ。",
+ "label": "Seedance 2.6 Flash",
+ "category": "料金・ガイド",
+ "sourceDate": "2026-12-27（公式料金ページの更新日）",
+ "sourceName": "BytePlus ModelArk 公式料金ページ",
+ "sourceUrl": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing",
+ "sections": [
+  {
+   "heading": "兄貴は4K、弟は身軽が売りだ！",
+   "text": "さあ、兄弟そろって顔見せだ！ 兄貴分のSeedance 2.6は720pから4Kまで。弟分のFlashは480p、720p、1080pの三つで、4Kは出せねえ。そのかわり、長さは兄貴とおんなじ4秒から30秒、音も付く、直しも継ぎ足しもできる。手本に渡せる素材は、兄貴が50個で弟は20個まで。背丈は負けても、働きっぷりは負けてねえや。"
+  },
+  {
+   "heading": "さあ、お代だ！ 弟の札から2割落とすよ",
+   "text": "横長の5秒をこさえて、定価は480pで0.250ドル、720pで0.508ドル、1080pで1.021ドル。ここから2割を落としな！ あたしのそろばんじゃ、順に約0.20ドル、0.41ドル、0.82ドルだ。兄貴は1080pの5秒で3.110ドル、こっちは負からねえ。下書きは弟、清書は兄貴。そんな振り分けも悪くねえだろ。ただし、手本に動画を渡すと勘定が変わって、もっとかかるよ。"
+  },
+  {
+   "heading": "閉まる時間が二つある、時計を合わせな",
+   "text": "ここは声を落として言うよ。個人の客は日本時間で1月15日の午前1時まで、会社の客は2月1日の午前1時まで。始まりは12月22日の夜10時だ。それと、使い始めるにも支度がいる。残高を30ドルより多く入れとくか、30ドルからの前払いプランか、回数券みてえなパックを買うかだ。これは開発者がプログラムから呼び出す窓口の値段で、よそのアプリの月額が下がる話じゃねえ。日本から申し込めるかどうかも、見た所じゃ確かめきれなかった。2割引きに釣られて30ドル寝かしちまったら、そいつは高い昼寝だ。作りてえもんが決まってから、ゆっくりおいで。弟は逃げやしねえよ。"
+  }
+ ],
+ "comparison": {
+  "title": "Seedance 2.6の兄弟、5秒でいくら？（割引前の定価）",
+  "unit": "ドル/本",
+  "conditions": "BytePlus ModelArkの公式例。16:9、5秒の出力、動画の入力なし。どれも割引前の定価で、2割引きになるのはFlashだけ。2026年12月28日確認。",
+  "sourceUrl": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing",
+  "rows": [
+   {
+    "label": "Flash 480p",
+    "value": 0.25
+   },
+   {
+    "label": "Flash 720p",
+    "value": 0.508
+   },
+   {
+    "label": "Flash 1080p",
+    "value": 1.021
+   },
+   {
+    "label": "2.6 720p",
+    "value": 1.264
+   },
+   {
+    "label": "2.6 1080p",
+    "value": 3.11
+   },
+   {
+    "label": "2.6 4K",
+    "value": 5.054
+   }
+  ]
+ },
+ "sale": {
+  "end": "2027-01-15T01:00:00+09:00",
+  "label": "個人は1月15日 1時まで"
+ },
+ "image": {
+  "url": "https://pd.w.org/2025/11/215690d856caad9f8.95901303-1152x1536.jpg",
+  "alt": "黒いコードで下がった、昔ながらの形の電球",
+  "kind": "photo",
+  "credit": "shirishpoudel07 / WordPress Photo Directory",
+  "rights": "CC0",
+  "rightsUrl": "https://wordpress.org/photos/photo/215690d856/"
+ },
+ "published": "2026-12-28",
+ "publishedAt": "2026-12-27T20:48:56.845Z"
+}

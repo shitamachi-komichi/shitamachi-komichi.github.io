@@ -1,0 +1,54 @@
+{
+ "slug": "seedance-26-flash-argolink-price-20261226",
+ "title": "Seedance 2.6 Flash、ArgoLinkなら720pが1秒0.069ドル！ 本家の2割引きと、はかりに載せて比べな",
+ "summary": "いろんなAIを取り次ぐArgoLinkが、Seedance 2.6 Flashの値を出した。720pで10秒こさえて約0.69ドル。本家BytePlusの割引中の値より、まだ下をくぐってるよ。",
+ "label": "Seedance 2.6 Flash",
+ "category": "料金・ガイド",
+ "sourceDate": "2026-12-26",
+ "sourceName": "ArgoLink公式ブログ Seedance 2.6 Flash 料金比較",
+ "sourceUrl": "https://argolink.io/en/blog/seedance-2-6-flash-api-pricing",
+ "sections": [
+  {
+   "heading": "本家が負けりゃ、取り次ぎ屋も負ける！",
+   "text": "右の皿に本家を載せな、左の皿に取り次ぎ屋を載せな、真ん中で財布が揺れてりゃ上等だ！ ArgoLinkってのは、よそのAIをまとめて取り次ぐ、開発者向けの窓口だよ。そこに並んだのが、ByteDanceの動画AI、Seedance 2.6の身軽なほう「Flash」。4秒から30秒まで、画質は720pと1080p。4Kが欲しけりゃ、兄貴分の2.6のほうへ回っとくれ。"
+  },
+  {
+   "heading": "さあ、お代だ！ 10秒で1ドル札がおつりを連れて帰る",
+   "text": "720pは1秒0.06943ドル、1080pは0.1396ドル。720pを10秒で約0.69ドル、1080pなら約1.40ドルだ。本家の定価は720pで0.1015ドルだから、3割2分安い。と、ここで威張っちゃいけねえ。本家はいま2割引きの真っ最中で、0.0812ドルまで下りてきてる。そいつと比べりゃ、差はざっと1割4分。それでも安いほうへ、はかりはちゃんと傾いてらあ。"
+  },
+  {
+   "heading": "皿の裏まで見てから買いな",
+   "text": "手本に動画を渡すと1秒0.0414ドルに下がるが、渡した動画の秒数も勘定に乗る。10秒渡して10秒作りゃ、720pで0.83ドルだ。しくじったぶんのお代は取らねえと書いてある。ただし、この比べっこをしたのはArgoLink自身だ。自分の店の自慢は、あたしの若い頃の武勇伝とおんなじで、少し割り引いて聞きな。残高の期限と、いくらから入金できるかは、このページじゃ見つからなかった。初めての店なら、まず小銭で一本。いい付き合いってのは、たいてい小さく始まるもんだよ。"
+  }
+ ],
+ "comparison": {
+  "title": "Seedance 2.6 Flash、720pの1秒はいくら？",
+  "unit": "ドル/秒",
+  "conditions": "16:9、720p、動画の入力なし。ArgoLinkが2026年12月26日に調べた値で、BytePlusの割引中は期間限定。",
+  "sourceUrl": "https://argolink.io/en/blog/seedance-2-6-flash-api-pricing",
+  "rows": [
+   {
+    "label": "ArgoLink",
+    "value": 0.06943
+   },
+   {
+    "label": "BytePlus 割引中",
+    "value": 0.0812
+   },
+   {
+    "label": "BytePlus 定価",
+    "value": 0.1015
+   }
+  ]
+ },
+ "image": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Chekhov_Shop_weights.jpg/1280px-Chekhov_Shop_weights.jpg",
+  "alt": "麻袋と分銅を載せた、昔の店の大きなはかり",
+  "kind": "photo",
+  "credit": "ISasha / Wikimedia Commons",
+  "rights": "パブリックドメイン",
+  "rightsUrl": "https://commons.wikimedia.org/wiki/File:Chekhov_Shop_weights.jpg"
+ },
+ "published": "2026-12-28",
+ "publishedAt": "2026-12-27T21:58:10.005Z"
+}

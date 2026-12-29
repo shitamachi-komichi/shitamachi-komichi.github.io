@@ -58,12 +58,12 @@
   "label": "1月1日 16時59分まで"
  },
  "image": {
-  "url": "https://pd.w.org/2026/04/38769d268d7877880.63143032-1152x1536.jpg",
-  "alt": "色とりどりの絵の具が混ざったパレットと青い筆",
-  "kind": "photo",
-  "credit": "Tawhid Sadman / WordPress Photo Directory",
-  "rights": "CC0",
-  "rightsUrl": "https://wordpress.org/photos/photo/38769d268d/"
+  "kind": "official",
+  "url": "https://cdn.openart.ai/cdn-cgi/image/width=1200,height=630,fit=cover,gravity=face,format=jpeg,quality=80,metadata=none/openart-strapi-assets/openart_holiday_sale_2026_share_13a07d37d6/openart_holiday_sale_2026_share_13a07d37d6.jpg",
+  "alt": "OpenArtの2026年ホリデーセール、年払いが最大37％引きの公式案内画像",
+  "credit": "OpenArt公式サイト",
+  "rights": "公式のセール案内画像を出典を示して紹介（転載を許す明記はなし）",
+  "rightsUrl": "https://openart.ai/terms/"
  },
  "published": "2026-12-30",
  "publishedAt": "2026-12-29T20:49:51.183Z"

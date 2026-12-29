@@ -18,12 +18,12 @@
   }
  ],
  "image": {
-  "url": "https://pd.w.org/2022/05/810629488462ff4a8.89868419-1152x1536.jpg",
-  "alt": "暗がりの中、飾り模様の入った灯りの真ん中でともるろうそく",
-  "kind": "photo",
-  "credit": "Shubham Sedani / WordPress Photo Directory",
-  "rights": "CC0",
-  "rightsUrl": "https://wordpress.org/photos/photo/8106294884/"
+  "kind": "official",
+  "url": "https://arxiv.org/html/2612.39090v1/figs/showcase_20_scenes.jpg",
+  "alt": "StreamRender-H3が1分間ずつ流し続けて作った、いろいろな場面を並べた論文の図14",
+  "credit": "StreamRender-H3 論文（NVIDIA Research、Imperial College London の研究チーム）",
+  "rights": "論文の図を出典を示して紹介（転載を許す明記はなし）",
+  "rightsUrl": "https://arxiv.org/html/2612.39090"
  },
  "published": "2026-12-30",
  "publishedAt": "2026-12-29T20:49:50.547Z"

@@ -38,12 +38,12 @@
   ]
  },
  "image": {
-  "url": "https://pd.w.org/2026/07/8456a5a707eb09f51.88405836-864x1536.jpg",
-  "alt": "青空の下、サーキットの直線に並んだ車を低い位置から見た眺め",
-  "kind": "photo",
-  "credit": "manfred03 / WordPress Photo Directory",
-  "rights": "CC0",
-  "rightsUrl": "https://wordpress.org/photos/photo/8456a5a707/"
+  "kind": "official",
+  "url": "https://arxiv.org/html/2612.39090v1/figs/engine_vs_render_single_car.jpg",
+  "alt": "ゲームのプログラムが描いた画面と、StreamRender-H3が仕上げた画面を比べた論文の図15",
+  "credit": "StreamRender-H3 論文（NVIDIA Research、Imperial College London の研究チーム）",
+  "rights": "論文の図を出典を示して紹介（転載を許す明記はなし）",
+  "rightsUrl": "https://arxiv.org/html/2612.39090"
  },
  "published": "2026-12-30",
  "publishedAt": "2026-12-29T20:49:50.676Z"

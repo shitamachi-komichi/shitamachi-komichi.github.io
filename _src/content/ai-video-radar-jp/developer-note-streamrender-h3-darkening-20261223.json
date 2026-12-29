@@ -1,0 +1,30 @@
+{
+ "slug": "developer-note-streamrender-h3-darkening-20261223",
+ "title": "AI開発の小話：平均点は上々、なのに絵が暗くなる！ 時計を持たねえ五人組の話",
+ "summary": "長く流すと、映像の頭のコマがふっと暗くなる。点数表には出ねえのに、目で見りゃ一発で分かる。そんな困りごとの正体を、NVIDIAなどの研究チームが論文に書き残してたよ。",
+ "label": "開発者の小話",
+ "category": "研究・新モデル",
+ "sourceDate": "2026-12-23（arXiv投稿日）",
+ "sourceName": "StreamRender-H3 論文 5.2節（arXiv）",
+ "sourceUrl": "https://arxiv.org/html/2612.39090",
+ "sections": [
+  {
+   "heading": "誰だい、行灯の火を細めたのは！",
+   "text": "点数よし、速さよし、ところが顔色だけが悪い！ StreamRender-H3の開発で、学習した長さを超えると、ひと区切りの頭のコマが256段階のうち約20段も暗くなった。平均点じゃ隠れちまうが、目で見りゃすぐ分かる。"
+  },
+  {
+   "heading": "犯人は、時計を持たねえ五人組だ",
+   "text": "画面全体を見渡す五つの印に、「今は何時だ」って札が付いてなかったんだ。長く流すほど、周りの時刻とずれていく。そこで五つに今の時刻を持たせたら、狂いは2段未満に収まったとさ。開発元の報告だよ。平均点に化かされるな、最後は目で見ろってこった。あたしの通信簿は、平均も中身も真っ暗だったがね。"
+  }
+ ],
+ "image": {
+  "url": "https://pd.w.org/2022/05/810629488462ff4a8.89868419-1152x1536.jpg",
+  "alt": "暗がりの中、飾り模様の入った灯りの真ん中でともるろうそく",
+  "kind": "photo",
+  "credit": "Shubham Sedani / WordPress Photo Directory",
+  "rights": "CC0",
+  "rightsUrl": "https://wordpress.org/photos/photo/8106294884/"
+ },
+ "published": "2026-12-30",
+ "publishedAt": "2026-12-29T20:49:50.547Z"
+}

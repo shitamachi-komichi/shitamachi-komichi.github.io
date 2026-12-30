@@ -1,0 +1,30 @@
+{
+ "slug": "developer-note-baram-still-mouths-20261229",
+ "title": "AI開発の小話：声は出てるのに口が動かねえ！ 子犬としゃべるための1万1千本",
+ "summary": "人間の動画だけで稽古させたAIに、アニメの絵や子犬の写真を渡したら、口がほとんど動かない。韓国Neosapienceの開発陣が、しくじりと手当てを論文に残してたよ。",
+ "label": "開発者の小話",
+ "category": "研究・新モデル",
+ "sourceDate": "2026-12-29（論文の日付）",
+ "sourceName": "Baram 技術報告書（arXiv）",
+ "sourceUrl": "https://arxiv.org/html/2612.46015",
+ "sections": [
+  {
+   "heading": "腹話術なら満点だ！",
+   "text": "人が来りゃしゃべる、笑う、うなずく。ところが黒い子犬が来たとたん、口はだんまりだ。しゃべるアバターAI、Baramの昔の試作で起きた話だよ。開発元の見立てじゃ、口の合った絵の動画が稽古場に足りなかった。"
+  },
+  {
+   "heading": "足りねえ手本は、こしらえろ",
+   "text": "そこで約7,800枚の絵に、別のAIで本物の人の声を当てて芝居をさせた。最後は人が一本ずつ目で確かめ、残ったのが約1万1,300本。どれだけ効いたかを厳密に比べた数字はない、と自分から断ってるのが律儀だねえ。犬に口をきかせるのも、楽な商売じゃねえや。"
+  }
+ ],
+ "image": {
+  "kind": "official",
+  "url": "https://arxiv.org/html/2612.46015v1/figs/legacy540_frames/15_animal_blackpuppy-6s.png",
+  "alt": "昔の試作モデルが黒い子犬の画像から作った映像の6秒目。口がほとんど動かない失敗例として論文の図4に載ったもの",
+  "credit": "Baram Technical Report（Neosapience）",
+  "rights": "CC BY 4.0（論文のライセンス）",
+  "rightsUrl": "https://arxiv.org/abs/2612.46015"
+ },
+ "published": "2026-12-31",
+ "publishedAt": "2026-12-30T20:55:34.962Z"
+}

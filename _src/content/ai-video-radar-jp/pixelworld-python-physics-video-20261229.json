@@ -1,0 +1,54 @@
+{
+ "slug": "pixelworld-python-physics-video-20261229",
+ "title": "PixelWorld、動画AIを使わずプログラムで映像を描く！ 物の動きの試験でSeedance 2.5を抜いたとさ",
+ "summary": "文章のAIにPythonを書かせ、落ちる、ぶつかる、流れるを計算して一コマずつ絵にする研究だ。物理の試験は60.46点。もっとも本物そっくりの質感は、まだ宿題だってよ。",
+ "label": "PixelWorld",
+ "category": "研究・新モデル",
+ "sourceDate": "2026-12-29（arXiv投稿、日本時間12月30日）",
+ "sourceName": "PixelWorld 公式GitHub（Sphere-AI-Lab）",
+ "sourceUrl": "https://github.com/Sphere-AI-Lab/PixelWorld",
+ "sections": [
+  {
+   "heading": "筆もいらねえ、カメラもいらねえ、算盤ひとつ！",
+   "text": "玉を転がしな、水をこぼしな、布を裂いてみな。動画AIがよくとちるのは、こういう当たり前の動きだ。そこで香港中文大学やByteDanceなどの研究陣は、絵の勘に頼るのをやめた。文章のAIにPythonのプログラムを書かせて、物の動きを計算し、画面の点の色までじかに吐き出させる。動画AIも、3Dの道具も、物理計算の既製品も使わねえってんだから、思い切ったもんだ。"
+  },
+  {
+   "heading": "さあ、答案を貼り出すよ",
+   "text": "静止画から続きを作る物理の試験「Physics-IQ」で、GPT-6.3-Astraに書かせたPixelWorldが60.46点。FLUX 3 Largeが51.11点、Seedance 2.5が42.43点だ。九種類の試験で動画AIに勝った、と研究陣は言ってる。自分たちの報告で、一部は過去の評価から引いた数字だ。それに測ってるのは動きの正しさ。見た目のきれいさの番付じゃねえから、そこは取り違えなさんな。"
+  },
+  {
+   "heading": "役者にゃ向かねえ、理科の先生だ",
+   "text": "手本の写真がありゃ質感を借りられるが、文章だけから本物らしい肌理を出すのは、まだ難しい課題だと書いてある。道具一式も「近く公開」の札で、今見られるのは見本のプログラム五本と実演だけ。芝居や広告より、実験の説明や教材に合いそうだ、ってのはあたしの見立てだよ。それでも、リンゴがなぜ落ちるかを言える映像ってのは頼もしい。財布がなぜ軽くなるかは、計算しなくても分かるんだがね。"
+  }
+ ],
+ "image": {
+  "kind": "official",
+  "url": "https://github.com/Sphere-AI-Lab/PixelWorld/raw/main/assets/fig3_pipeline.png",
+  "alt": "PixelWorldと3Dの部品を組む方法を、同じ条件で比べた公式の図",
+  "credit": "PixelWorld 研究チーム（Sphere-AI-Lab）",
+  "rights": "Apache-2.0（公式リポジトリのライセンス）",
+  "rightsUrl": "https://github.com/Sphere-AI-Lab/PixelWorld"
+ },
+ "comparison": {
+  "title": "物の動きの正しさを見る試験 Physics-IQ",
+  "unit": "点",
+  "conditions": "静止画から動画を作る条件。研究チームの報告で、一部は過去の評価から引いた数値。高いほど良い。",
+  "sourceUrl": "https://github.com/Sphere-AI-Lab/PixelWorld",
+  "rows": [
+   {
+    "label": "PixelWorld（GPT-6.3-Astra）",
+    "value": 60.46
+   },
+   {
+    "label": "FLUX 3 Large",
+    "value": 51.11
+   },
+   {
+    "label": "Seedance 2.5",
+    "value": 42.43
+   }
+  ]
+ },
+ "published": "2026-12-31",
+ "publishedAt": "2026-12-30T20:55:35.622Z"
+}

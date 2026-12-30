@@ -1,0 +1,58 @@
+{
+ "slug": "krea-new-year-yearly-sale-202612",
+ "title": "Krea、年払いが最大70％引き！ Maxは月140ドルが42ドル、KlingとSeedanceのおまけ付きだ",
+ "summary": "いろんな絵と動画のAIを一軒で使えるKreaが、年払いを大きく負けてる。Kling 4.5 PreviewとSeedance 2.6の無料分も付く。締め切りは、公式の料金ページに書いてなかったよ。",
+ "label": "Krea",
+ "category": "料金・ガイド",
+ "sourceDate": "2026-12-31確認",
+ "sourceName": "Krea公式 料金ページ",
+ "sourceUrl": "https://www.krea.ai/pricing",
+ "sections": [
+  {
+   "heading": "灯りがついた、札が落ちた、さあ見てきな！",
+   "text": "提灯に灯を入れな、そろばんを出しな、家の者にひと声かけな！ Kreaの年払いだ。どれもひと月あたりの値で言うよ。いちばん上のMaxは140ドルが42ドル、70％引き。Proは42ドルが21ドルで、きっちり半分。会社向けのBusinessは200ドルが96ドル。Basicも9ドルが5ドルになってる。"
+  },
+  {
+   "heading": "おまけは動画だ、数えて持ってきな",
+   "text": "Proには、Kling 4.5 PreviewとSeedance 2.6の無料分が5本ずつ。Maxなら10本ずつだ。画像のほうは、Nano Banana 3とKling Image 4.0が7日間使い放題と書いてある。動画の使い放題じゃねえよ、画像だよ。そこを聞き違えて走り出すお客さんが、毎年ひとりはいるんだ。Basicにゃ動画の無料分は載ってねえ。"
+  },
+  {
+   "heading": "安いからって、判子を先に出すんじゃねえ",
+   "text": "年払いは、12か月分をまとめて払う約束だ。Maxなら42ドルが十二で504ドル。終わりの日は料金ページに見当たらねえ。割引を集めたvidfareってサイトは日本時間の1月11日17時までと書いてるが、公式じゃ確かめられなかったから、当てにしすぎちゃいけねえ。二年目の値段も書いてなかった。規約だと契約はひとりでに続いて、途中でやめても日割りの返金はなしだ。続ける気がねえなら、更新の前に止める日を暦へ書いときな。新しい暦の最初の書き込みがそれってのも、しっかり者らしくていいじゃねえか。"
+  }
+ ],
+ "image": {
+  "url": "https://pd.w.org/2024/06/681666b07737fcbe7.43609836-1152x1536.jpeg",
+  "alt": "黒と赤の文字が入った白い提灯が、暗い背景に整然と並ぶ様子",
+  "kind": "photo",
+  "credit": "Rich Tabor / WordPress Photo Directory",
+  "rights": "CC0",
+  "rightsUrl": "https://wordpress.org/photos/photo/681666b077/"
+ },
+ "comparison": {
+  "title": "Krea、ひと月あたりの通常と年払いセール",
+  "unit": "ドル/月",
+  "conditions": "年払いは1年分をまとめて払う場合のひと月あたり。2026年12月31日確認。",
+  "sourceUrl": "https://www.krea.ai/pricing",
+  "rows": [
+   {
+    "label": "Pro 通常",
+    "value": 42
+   },
+   {
+    "label": "Pro 年払い",
+    "value": 21
+   },
+   {
+    "label": "Max 通常",
+    "value": 140
+   },
+   {
+    "label": "Max 年払い",
+    "value": 42
+   }
+  ]
+ },
+ "published": "2026-12-31",
+ "publishedAt": "2026-12-30T20:55:35.232Z"
+}

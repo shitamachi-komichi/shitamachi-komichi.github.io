@@ -1,0 +1,58 @@
+{
+ "slug": "fal-happywan-half-price-until-20270114",
+ "title": "HappyWan、falで50％引き！ 1月14日の朝9時まで、札の読み方だけは気をつけな",
+ "summary": "最長45秒を一気に作るHappyWanが、falのAPIで半額だ。ただし、並んでる値段が割引の前か後かは書いてねえ。そこを飛ばして勘定すると、倍ちがっちまうよ。",
+ "label": "HappyWan / fal",
+ "category": "料金・ガイド",
+ "sourceDate": "2026-12-31確認",
+ "sourceName": "fal公式 HappyWan（文章から動画）",
+ "sourceUrl": "https://fal.ai/models/alibaba/happy-wan/text-to-video",
+ "sections": [
+  {
+   "heading": "松の内が明けても、まだ半額だ！",
+   "text": "餅は食った、年玉は配った、財布は寝込んだ。そんな正月明けまで待っててくれる札があるよ。AlibabaのHappyWanを、文章から動画にする窓口が50％引き。幕が下りるのは協定世界時の1月14日0時、日本じゃ同じ日の朝9時だ。前の晩に頼みゃ間に合うが、昼まで寝てたらおしまいだぜ。"
+  },
+  {
+   "heading": "さあ、お代だ！ と言いてえが、ちょいと待った",
+   "text": "札はこうだ。1秒あたり480pが0.05ドル、720pが0.10ドル、1080pが0.20ドル。音も付けられる。だが、これが引く前なのか引いた後なのか、ページに書いてねえんだ。手がかりはある。Alibaba Cloudのシンガポール向けの定価と、ぴったり同じ額なんだよ。だったら引く前の値で、実際は1080pが0.10ドルじゃねえか、ってのがあたしの読みだ。読みは読み、約束じゃねえよ。"
+  },
+  {
+   "heading": "最初の一本は、短く切りな",
+   "text": "1080pを45秒なら、札どおりで9ドル、半分なら4.50ドル。この差は大きいや。まず5秒を一本頼んで、引かれた額を見てから長いのへ行きな。期限が過ぎた後の値段も、このページにゃ出ちゃいねえ。割引の札が付いてるのは、あたしが見た「文章から動画」の窓口だ。写真から作るほうは、そっちの札を見てくんな。急がば回れ、安売りの日こそ指差し確認だ。"
+  }
+ ],
+ "image": {
+  "url": "https://pd.w.org/2025/01/77678c2215e8e7d2.10688355-1536x1024.jpg",
+  "alt": "香や香辛料を盛った色とりどりの鉢が並ぶ、市場の店先",
+  "kind": "photo",
+  "credit": "Nilo Velez / WordPress Photo Directory",
+  "rights": "CC0",
+  "rightsUrl": "https://wordpress.org/photos/photo/77678c2215/"
+ },
+ "sale": {
+  "end": "2027-01-14T09:00:00+09:00",
+  "label": "1月14日 9時まで"
+ },
+ "comparison": {
+  "title": "HappyWan、falの1秒あたりの表示価格",
+  "unit": "ドル/秒",
+  "conditions": "文章から動画を作るAPI。2026年12月31日確認。50％引きの前か後かは、ページに記載なし。",
+  "sourceUrl": "https://fal.ai/models/alibaba/happy-wan/text-to-video",
+  "rows": [
+   {
+    "label": "480p",
+    "value": 0.05
+   },
+   {
+    "label": "720p",
+    "value": 0.1
+   },
+   {
+    "label": "1080p",
+    "value": 0.2
+   }
+  ]
+ },
+ "published": "2026-12-31",
+ "publishedAt": "2026-12-30T20:55:35.361Z"
+}

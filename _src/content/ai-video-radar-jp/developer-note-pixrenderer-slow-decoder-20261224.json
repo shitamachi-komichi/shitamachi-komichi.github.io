@@ -1,0 +1,30 @@
+{
+ "slug": "developer-note-pixrenderer-slow-decoder-20261224",
+ "title": "AI開発の小話：絵は描けた、ほどくのが遅え！ 荷ほどき役に暇を出した話",
+ "summary": "動画を描く工程を四回まで縮めたら、最後に画素へ戻す係のほうが長くかかってた。PixRendererの開発陣は、その係を本番の持ち場から外しちまったよ。",
+ "label": "開発者の小話",
+ "category": "研究・新モデル",
+ "sourceDate": "2026-12-24（論文の投稿日、12月28日改訂）",
+ "sourceName": "PixRenderer 公式ページ",
+ "sourceUrl": "https://enderfga.cn/PixRenderer/",
+ "sections": [
+  {
+   "heading": "四手で描いて、会計で大行列！",
+   "text": "動画AIってのは、縮めた下絵を描いて、最後に本物の画素へほどく。PixRendererの仲間が描く手間を四回に減らしてみりゃ、おかしなことになった。ほどく係の3D VAEが、四回ぶん全部より長くかかってやがる。"
+  },
+  {
+   "heading": "師匠は稽古場、店番は小僧",
+   "text": "そこで大きな係は稽古の手本役にまわし、本番は2,670万個の小さな部品に任せた。同じ720pをほどく時間は、公式の比べで25.7分の1。ただし見た目の近さを測る物差しのひとつじゃ、師匠がまだ上だとさ。急ぐ日ほど、詰まってるのは出口のほうだねえ。"
+  }
+ ],
+ "image": {
+  "kind": "official",
+  "url": "https://enderfga.cn/PixRenderer/media/hero/morning-04.webp",
+  "alt": "PixRendererが仕上げた映像の一コマ。海沿いの道を走るキャンピングカー",
+  "credit": "PixRenderer 研究チーム",
+  "rights": "出典を示して紹介（転載を許す明記はなし）",
+  "rightsUrl": "https://enderfga.cn/PixRenderer/"
+ },
+ "published": "2027-01-01",
+ "publishedAt": "2026-12-31T20:51:15.031Z"
+}

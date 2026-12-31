@@ -1,0 +1,54 @@
+{
+ "slug": "pixrenderer-vae-free-streaming-20261224",
+ "title": "PixRenderer、灰色の箱を並べりゃ実写風の動画に！ 24GBのGPUで動く、中身も配るよ",
+ "summary": "積み木みてえな下絵や棒人間を渡すと、届いたそばから映像に仕上げる50億の部品のモデルだ。コードも中身もApache-2.0。ただし、いちばん速い仕掛けは店の奥だよ。",
+ "label": "PixRenderer",
+ "category": "研究・新モデル",
+ "sourceDate": "2026-12-24（論文の投稿日、12月28日改訂）",
+ "sourceName": "PixRenderer 公式GitHub",
+ "sourceUrl": "https://github.com/Enderfga/PixRenderer",
+ "sections": [
+  {
+   "heading": "箱でよし、棒でよし、点々でよし！",
+   "text": "絵心がねえ？ 結構、結構、箱が積めりゃ上等だ。灰色の箱、線画、骨組みの棒人間、点の集まり。そいつを動かした下絵の動画に、文章で「朝の海辺」とでも注文を添える。するとPixRendererが、12コマずつ仕上げて出してくる。最初の一枚を渡しゃ、人物の背格好もそっちに合わせるってよ。"
+  },
+  {
+   "heading": "下絵の色に、染まらねえのが腕だ",
+   "text": "この手の道具の悩みは、下絵の色が仕上がりへにじむこと。稽古のときに下絵の色をでたらめに回して、色より形を見る癖をつけた。にじみの割合は38.96％で、同じ大きさのEdenLiveは53.27％。もっとも総合点なら、部品が330億もあるSolarRendererが64.11点で、こっちの60.38点より上だ。どれも開発元の試験だよ。"
+  },
+  {
+   "heading": "速い札には、但し書きがあらあ",
+   "text": "1280×704で毎秒25.65コマ、とある。だがこいつはGPU二基に、軽くした中身を載せた時の話で、その仕掛けは今回の配布に入ってねえ。手元で動かすなら記憶24GBのGPUが要る。それでもコードも中身もApache-2.0、ComfyUIの部品も付いて、4Kへ伸ばす口もある。ゲームや芝居の下見に向きそうだ、ってのはあたしの見立てだ。子どもの積み木を笑っちゃいけねえ、あれは立派な絵コンテだったんだよ。"
+  }
+ ],
+ "image": {
+  "kind": "official",
+  "url": "https://github.com/Enderfga/PixRenderer/raw/main/assets/teaser.webp",
+  "alt": "灰色の道を走る灰色のキャンピングカーの下絵が、少しずつ実写風の映像に仕上がる公式の見本",
+  "credit": "PixRenderer 研究チーム",
+  "rights": "Apache-2.0（公式リポジトリのライセンス）",
+  "rightsUrl": "https://github.com/Enderfga/PixRenderer"
+ },
+ "comparison": {
+  "title": "下絵の色が仕上がりににじむ割合",
+  "unit": "％",
+  "conditions": "開発元による試験。低いほど良い。モデルの大きさはPixRendererとEdenLiveが50億、SolarRendererが330億。",
+  "sourceUrl": "https://enderfga.cn/PixRenderer/",
+  "rows": [
+   {
+    "label": "PixRenderer",
+    "value": 38.96
+   },
+   {
+    "label": "EdenLive",
+    "value": 53.27
+   },
+   {
+    "label": "SolarRenderer",
+    "value": 78.91
+   }
+  ]
+ },
+ "published": "2027-01-01",
+ "publishedAt": "2026-12-31T20:51:15.368Z"
+}

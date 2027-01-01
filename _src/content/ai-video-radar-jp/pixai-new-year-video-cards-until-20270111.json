@@ -1,0 +1,70 @@
+{
+ "slug": "pixai-new-year-video-cards-until-20270111",
+ "title": "PixAIの正月セール、アニメ動画の札が5秒1本0.25ドルから！ 年払いは半額、1月11日いっぱいだ",
+ "summary": "会員じゃなくても買える動画の札が六種類。最大45秒の音付き動画を作るYuzuの札もある。年払いの半額は最初だけで、次の自動更新は元の値段だよ。",
+ "label": "PixAI / 正月セール",
+ "category": "料金・ガイド",
+ "sourceName": "PixAI 公式ブログ",
+ "sourceUrl": "https://blog.pixai.art/en/pixai-new-year-2027-offers/",
+ "sourceDate": "2026-12-31（公式ブログ）",
+ "sections": [
+  {
+   "heading": "松が取れる前に、札を引いていきな！",
+   "text": "アニメの絵が得意なPixAIが、元日から正月セールを始めた。催しは日本時間の1月12日午前0時まで、つまり11日いっぱいだ。動画好きの目当ては「動画生成カード」。札1枚で5秒の動画が1本できる。15秒なら3枚だ。月々の会費を払ってなくても買えるよ。"
+  },
+  {
+   "heading": "さあ、お代だ！ 六枚並べて見比べな",
+   "text": "Tsubaki Video Flashは20枚で5ドル、1本0.25ドル。V4.2 Liteは15枚で5ドル、Tsubaki Videoは12枚で5ドル。Yuzu Basicは10枚5ドル、V4.2は20枚12ドル、Yuzu Proは10枚15ドルだ。Yuzuってのは12月に出た新顔で、セリフも音楽も効果音もいっしょに、最大45秒まで作れるとさ。ただし札は買った種類にしか使えねえから、安さだけで飛びつくんじゃないよ。"
+  },
+  {
+   "heading": "年払いは半額、だが来年の札も見な",
+   "text": "新しく入る年会員は50％引き。月払いからの切り替えも、手動の更新も半額だ。けど自動更新は対象外で、次の回から元の値段に戻る。アプリの店で直に買う分も外れる。元の金額は、このブログに書いてなかった。動画の札の使用期限も、画面の細かさも、BasicとProの違いもだ。買ったあとの返金は原則なし。お年玉ってのは、袋の中を見てから使い道を決めるのが楽しいんだ。"
+  }
+ ],
+ "image": {
+  "kind": "official",
+  "url": "https://blog.pixai.art/wp-content/uploads/2026/12/blog-admin-6a3f6475-7d85-4d5a-8f3a-1a63f2a6e883.webp",
+  "alt": "PixAIの正月セールで売られる動画生成カードの案内画面",
+  "credit": "PixAI",
+  "rights": "出典を示して紹介（転載を許す明記はなし）",
+  "rightsUrl": "https://pixai.art/terms"
+ },
+ "comparison": {
+  "title": "動画生成カード、5秒の動画1本あたりの値段",
+  "unit": "ドル",
+  "conditions": "カードの値段を枚数で割って編集部が計算（端数は四捨五入）。1枚で5秒の動画1本。モデルごとに性能は違う",
+  "sourceUrl": "https://blog.pixai.art/en/pixai-new-year-2027-offers/",
+  "rows": [
+   {
+    "label": "Tsubaki Video Flash",
+    "value": 0.25
+   },
+   {
+    "label": "V4.2 Lite",
+    "value": 0.33
+   },
+   {
+    "label": "Tsubaki Video",
+    "value": 0.42
+   },
+   {
+    "label": "Yuzu Basic",
+    "value": 0.5
+   },
+   {
+    "label": "V4.2",
+    "value": 0.6
+   },
+   {
+    "label": "Yuzu Pro",
+    "value": 1.5
+   }
+  ]
+ },
+ "sale": {
+  "end": "2027-01-12T00:00:00+09:00",
+  "label": "1月11日いっぱい（催し全体の期限）"
+ },
+ "published": "2027-01-02",
+ "publishedAt": "2027-01-01T20:54:59.380Z"
+}

@@ -1,0 +1,34 @@
+{
+ "slug": "joi-c1-avatar-rtx-4090-realtime-202612",
+ "title": "Joi C1-Avatar、写真1枚がその場でしゃべる！ 家庭用のRTX 4090一枚で毎秒29コマだ",
+ "summary": "Tencentが、しゃべって歌うアバターの軽い版を配り始めた。人も3Dもアニメも、ペットまでいける。画面は540p、上の二つの版はまだこれからだ。",
+ "label": "Joi C1-Avatar",
+ "category": "研究・新モデル",
+ "sourceName": "Tencent 公式GitHub",
+ "sourceUrl": "https://github.com/Tencent/Joi-C1-Avatar",
+ "sourceDate": "2026年12月（公式GitHubの公開月）",
+ "sections": [
+  {
+   "heading": "しゃべりな、歌いな、愛想よくしな！",
+   "text": "無口な看板娘に、口をきかせてみようって品だ。顔の絵を1枚と、声を渡す。するとJoi C1-Avatarが、声に口を合わせた映像をその場で流してくれる。写真みてえな人物でも、3Dでもアニメでも、ペットでもかまわねえ。「こう動いてくれ」と文章で注文も付けられるよ。"
+  },
+  {
+   "heading": "お屋敷の機械じゃねえ、机の下の一枚だ",
+   "text": "配り始めたのは、いちばん軽いTurbo版。RTX 4090か、記憶16GB以上のRTX 50シリーズが一枚あればいい。360pで作った絵を540pに引き伸ばして、毎秒29コマ。流しながら間に合う勘定だ。こいつはTencentの測った数字で、よその検証は見つけちゃいねえ。上のStandard版とPro版は「近日」の札が下がったまんまだ。"
+  },
+  {
+   "heading": "のれんをくぐる前に、貼り紙を読みな",
+   "text": "自前のコードはApache-2.0。ところが中身の土台はMiniMaxのH3で、そっちの規約が付いてくる。使える土地からEU、イギリス、韓国、アメリカが外れてるってんだ。日本の名は外れた国の中にねえが、よその国へ品を出すお客さんは、ことによく読みな。顔と声は、本人の許しをもらったものだけ。AIで作ったと、はっきり書くのも約束だ。口が達者になったぶん、礼儀も達者でいこうじゃねえか。"
+  }
+ ],
+ "image": {
+  "kind": "official",
+  "url": "https://github.com/Tencent/Joi-C1-Avatar/raw/main/docs/gallery/tier_compare_stylized.webp",
+  "alt": "Joi C1-AvatarのPro版、Standard版、Turbo版の映りを、絵柄のアバターで並べて比べた公式画像",
+  "credit": "Tencent Joi チーム",
+  "rights": "Apache-2.0（公式リポジトリのコードのライセンス）",
+  "rightsUrl": "https://github.com/Tencent/Joi-C1-Avatar"
+ },
+ "published": "2027-01-02",
+ "publishedAt": "2027-01-01T20:54:59.530Z"
+}

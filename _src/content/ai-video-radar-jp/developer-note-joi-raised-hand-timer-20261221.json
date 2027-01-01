@@ -1,0 +1,30 @@
+{
+ "slug": "developer-note-joi-raised-hand-timer-20261221",
+ "title": "AI開発の小話：手を上げて、はて何秒たった？ 始まりを忘れちまうアバターの話",
+ "summary": "「6秒上げて、2秒で下ろせ」。簡単な注文のはずが、流しっぱなしの映像AIにゃ難題だった。Tencentの開発陣が持たせたのは、注文ごとの時計だ。",
+ "label": "開発者の小話",
+ "category": "研究・新モデル",
+ "sourceName": "Joi C1 論文（arXiv）",
+ "sourceUrl": "https://arxiv.org/html/2612.35768",
+ "sourceDate": "2026-12-21（論文の投稿日）",
+ "sections": [
+  {
+   "heading": "五秒目も六秒目も、おんなじ格好！",
+   "text": "右手を6秒上げて、2秒かけて下ろしな。子どもでもできる芸だが、Joi C1の映像AIは困った。覚えていられる昔は、およそ4.96秒ぶん。5秒を過ぎると、いつ手を上げたか忘れちまう。見た目は同じだから、まだ上げとくのか、もう下ろすのか分からねえ。"
+  },
+  {
+   "heading": "注文ひとつに、時計をひとつ",
+   "text": "そこで開発陣は、注文が入るたびに時の目盛りを合わせ直した。始まりが記憶からこぼれても、何秒たったかは分かる仕掛けだ。忘れっぽいのを叱らずに、時計を持たせてやる。うちの台にも一つ置いときてえや。"
+  }
+ ],
+ "image": {
+  "kind": "photo",
+  "url": "https://pd.w.org/2022/01/41161d69e1dae7b04.10463038-1536x1024.jpg",
+  "alt": "腕時計の文字盤を間近から写した写真",
+  "credit": "A.I. Sajib / WordPress Photo Directory",
+  "rights": "CC0",
+  "rightsUrl": "https://wordpress.org/photos/photo/41161d69e1/"
+ },
+ "published": "2027-01-02",
+ "publishedAt": "2027-01-01T20:54:59.231Z"
+}

@@ -1,0 +1,34 @@
+{
+ "slug": "stereograft-text-to-3d-video-20261217",
+ "title": "StereoGraft、文章から右目と左目の立体動画を作る！ 追加の仕込みなし、24GBのGPUが目安だ",
+ "summary": "今ある動画AIに手を加えず、右目用の映像をもう一本こさえる研究だ。Wan 2.1なら5秒ほどの動画で7.6分。赤と青の眼鏡で見る形にも書き出せるよ。",
+ "label": "StereoGraft",
+ "category": "研究・新モデル",
+ "sourceName": "StereoGraft 公式GitHub",
+ "sourceUrl": "https://github.com/IsraelBenDavid/StereoGraft",
+ "sourceDate": "2026-12-17（論文の公開日）",
+ "sections": [
+  {
+   "heading": "片目をつぶったお客さん、もったいねえ！",
+   "text": "右目で見な、左目で見な、両方そろえて飛び出しな！ 人の目ってのは、左右でちょいと違う景色を見てるから奥行きが分かる。StereoGraftは文章から動画を作るときに、左目用と右目用を一組でこさえようって品だ。普通の動画を渡して、立体に直すこともできる。"
+  },
+  {
+   "heading": "新しく仕込まねえのが自慢だ",
+   "text": "土台のWan 2.1やLTX-2.3には、稽古をつけ直さねえ。左目の絵を作る途中で奥行きを読み取って、そこから右目の絵を枝分かれさせる。片目にしか見えねえ物陰は、右目のほうで描き足すって寸法だ。似たやり方の品と比べて、半分足らずの時間で立体動画ができたってのは開発元の報告だよ。"
+  },
+  {
+   "heading": "さあ、手間と道具の勘定だ",
+   "text": "Wan 2.1で832×480、81コマ、5秒ほどの動画が7.6分。48GBのGPUで測った数字で、記憶は17.7GiB使った。だから24GBの品で足りるはずだとさ。書き出しは左右別々、横並び、赤青眼鏡用の三通り。ただし出来上がりに音は入らねえ。コードはMITでも、奥行きを読む部品の中身は非商用の決まりだから、商売に使うなら先にそこを見な。押し入れの赤青眼鏡、捨てねえでおいてよかったなあ。"
+  }
+ ],
+ "image": {
+  "kind": "official",
+  "url": "https://github.com/IsraelBenDavid/StereoGraft/raw/main/assets/overview.png",
+  "alt": "StereoGraftが左目用の映像から右目用の映像を枝分かれさせて作る流れを示した公式の図",
+  "credit": "StereoGraft 研究チーム",
+  "rights": "MIT（公式リポジトリのコードのライセンス）",
+  "rightsUrl": "https://github.com/IsraelBenDavid/StereoGraft"
+ },
+ "published": "2027-01-02",
+ "publishedAt": "2027-01-01T20:54:59.830Z"
+}
